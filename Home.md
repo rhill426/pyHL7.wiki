@@ -1,5 +1,5 @@
 Welcome to the pyHL7 wiki!
 <br>
 Click on 
-[Tutorial](https://rawcdn.githack.com/rhill426/pyHL7/master/Tutorial/pyHL7_User_Guide.htm)
+[Tutorial](https://raw.githack.com/rhill426/pyHL7/master/Tutorial/pyHL7_User_Guide.htm)
  to view usage of library
